@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+airflow_pipeline/logs/
+airflow_pipeline/*.pid
+airflow_pipeline/airflow.db
+airflow_pipeline/standalone_admin_password.txt
+*.pid
